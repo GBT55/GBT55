@@ -15,8 +15,8 @@ Here are some ideas to get you started:
 ### Todoist Stats
 
 <!-- TODO-IST:START -->
-🏆  **33,123** Karma Points           
-🌸  Completed **1** tasks today           
+🏆  **33,125** Karma Points           
+🌸  Completed **0** tasks today           
 🗓  Completed **28** tasks this week           
 ✅  Completed **5,570** tasks so far           
 🔥  Current streak: **0 days** - Start one today!           
