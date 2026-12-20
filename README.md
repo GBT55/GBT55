@@ -15,10 +15,10 @@ Here are some ideas to get you started:
 ### Todoist Stats
 
 <!-- TODO-IST:START -->
-🏆  **33,326** Karma Points           
+🏆  **33,346** Karma Points           
 🌸  Completed **0** tasks today           
-🗓  Completed **37** tasks this week           
-✅  Completed **5,607** tasks so far           
-🔥  Current streak: **1 day**           
+🗓  Completed **43** tasks this week           
+✅  Completed **5,613** tasks so far           
+🔥  Current streak: **2 days**           
 ⏳  Longest streak is **17** days
 <!-- TODO-IST:END -->
